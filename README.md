@@ -49,7 +49,6 @@
       <h3>🕵️ <a href="https://github.com/evaabuilds/veilbreak">Veilbreak</a></h3>
       <p>Browser extension that proves where your personal data really goes: <b>canary tracing</b>, leak blocking and consent-lie detection.</p>
       <img src="https://img.shields.io/badge/Chrome-Extension-4285F4?style=flat-square&logo=googlechrome&logoColor=white" />
-      <img src="https://img.shields.io/badge/Status-In%20progress-FF4FA3?style=flat-square" />
     </td>
   </tr>
 </table>
