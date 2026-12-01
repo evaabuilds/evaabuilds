@@ -1,12 +1,12 @@
 <!-- Header banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,100:E100FF&height=220&section=header&text=Building%20AI-Powered%20Developer%20Tools&fontSize=40&fontColor=ffffff&fontAlignY=36&desc=Security%20%7C%20Privacy%20%7C%20VS%20Code%20and%20Chrome%20Extensions&descAlignY=58&descSize=18&animation=fadeIn" alt="Header banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,100:E100FF&height=220&section=header&text=Building%20Tools%20for%20Safer%20Code&fontSize=40&fontColor=ffffff&fontAlignY=36&desc=Security%20%7C%20Privacy%20%7C%20VS%20Code%20and%20Chrome%20Extensions&descAlignY=58&descSize=18&animation=fadeIn" alt="Header banner" />
 </p>
 
 <!-- Typing animation -->
 <p align="center">
   <a href="https://github.com/evaabuilds">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=E100FF&center=true&vCenter=true&width=650&lines=BCA+student+who+learns+by+building;I+build+AI-powered+security+tools;Shipped+a+VS+Code+extension+to+the+Marketplace;Now+building+a+privacy+extension+for+Chrome" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=E100FF&center=true&vCenter=true&width=650&lines=BCA+student+who+learns+by+building;I+build+security+tools+for+developers;Shipped+a+VS+Code+extension+to+the+Marketplace;Now+building+a+privacy+extension+for+Chrome" alt="Typing intro" />
   </a>
 </p>
 
