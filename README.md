@@ -6,7 +6,7 @@
 <!-- Typing animation -->
 <p align="center">
   <a href="https://github.com/evaabuilds">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF4FA3&center=true&vCenter=true&width=650&lines=BCA+student+who+learns+by+building;I+build+security+tools+for+developers;Shipped+a+VS+Code+extension+to+the+Marketplace;Now+building+a+privacy+extension+for+Chrome" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF4FA3&center=true&vCenter=true&width=700&lines=Turning+ideas+into+real+products;From+idea+to+code+to+launch;Building+tools+that+make+developers%27+lives+easier;Published+on+the+VS+Code+Marketplace;Curious+mind%2C+endless+ideas;If+I+can+imagine+it%2C+I+can+build+it" alt="Typing intro" />
   </a>
 </p>
 
