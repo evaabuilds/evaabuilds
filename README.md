@@ -1,6 +1,6 @@
 <!-- Header banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,100:E100FF&height=220&section=header&text=Hi,%20I%27m%20Eva&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Developer%20in%20Progress%20%7C%20Security%20and%20Privacy%20Tools&descAlignY=58&descSize=18&animation=fadeIn" alt="Header banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,100:E100FF&height=220&section=header&text=Developer%20in%20Progress&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Security%20and%20Privacy%20Tools&descAlignY=60&descSize=20&animation=fadeIn" alt="Header banner" />
 </p>
 
 <!-- Typing animation -->
