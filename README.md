@@ -20,11 +20,11 @@
 ## 🌸 About me
 
 - 🎓 BCA student from Madhya Pradesh, India
-- 🛡️ Passionate about **application security** and **online privacy**
-- 🧩 I build developer tools: a code security scanner, a VS Code extension and a Chrome privacy extension
-- 🚀 Published my first VS Code extension, **GateKeep Live**, on the Visual Studio Code Marketplace
-- 🌱 Currently learning Git and GitHub in depth, browser extensions and software architecture
-- 🤝 Open to collaborations, internships and new learning opportunities
+- 🛡️ Focused on **application security** and **digital privacy**
+- 🧩 I build tools that catch security issues early and keep personal data safe online
+- 🚀 Creator of **GateKeep Live**, a security extension published on the VS Code Marketplace
+- 🔭 Currently exploring browser security and privacy laws like India's **DPDP Act**
+- 🤝 Open to internships, collaborations and exciting projects
 
 ---
 
