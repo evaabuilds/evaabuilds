@@ -20,7 +20,7 @@
 ## 🌸 About me
 
 - 🎓 BCA student from Madhya Pradesh, India
-- 🛡️ Focused on **application security** and **digital privacy**
+- 💡 **Idea in, product out**: whatever sparks my curiosity, I turn into something real
 - 🧩 I build tools that catch security issues early and keep personal data safe online
 - 🚀 Creator of **GateKeep Live**, a security extension published on the VS Code Marketplace
 - 🔭 Currently exploring browser security and privacy laws like India's **DPDP Act**
