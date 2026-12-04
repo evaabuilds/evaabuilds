@@ -32,23 +32,32 @@
 
 <table>
   <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h3>🛡️ <a href="https://github.com/evaabuilds/gatekeep">GateKeep</a></h3>
       <p>AI Code Security Gate. Paste code and get <b>Semgrep</b> findings plus an <b>AI review</b> with severity, explanation and a suggested fix.</p>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
       <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
       <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
     </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <h3>⚡ <a href="https://github.com/evaabuilds/gatekeep-live">GateKeep Live</a></h3>
       <p>VS Code extension for <b>live security scanning</b> of Python and JavaScript, with AI-powered fixes right inside the editor.</p>
       <a href="https://marketplace.visualstudio.com/items?itemName=evaabuilds.gatekeep-live"><img src="https://img.shields.io/badge/VS%20Code-Marketplace-007ACC?style=flat-square" /></a>
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
     </td>
-    <td width="33%" valign="top">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3>🕵️ <a href="https://github.com/evaabuilds/veilbreak">Veilbreak</a></h3>
       <p>Browser extension that proves where your personal data really goes: <b>canary tracing</b>, leak blocking and consent-lie detection.</p>
       <img src="https://img.shields.io/badge/Chrome-Extension-4285F4?style=flat-square&logo=googlechrome&logoColor=white" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>🪞 <a href="https://github.com/evaabuilds/twinframe">Twinframe</a></h3>
+      <p>Any website in, working code out. Paste a link, pick a part, a page or the whole site, and get a <b>live, moving clone</b> plus clean code. Works on phone too.</p>
+      <a href="http://94.130.12.51:8443"><img src="https://img.shields.io/badge/Try%20it-Live-FF4FA3?style=flat-square" /></a>
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+      <img src="https://img.shields.io/badge/Puppeteer-40B5A4?style=flat-square&logo=puppeteer&logoColor=white" />
     </td>
   </tr>
 </table>
