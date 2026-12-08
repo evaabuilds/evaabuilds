@@ -65,7 +65,7 @@
     <td width="50%" valign="top">
       <h3>🪞 <a href="https://github.com/evaabuilds/twinframe">Twinframe</a></h3>
       <p>Any website in, working code out. Paste a link, pick a part, a page or the whole site, and get a <b>live, moving clone</b> plus clean code. Works on phone too.</p>
-      <a href="http://94.130.12.51:8443"><img src="https://img.shields.io/badge/Try%20it-Live-FF4FA3?style=flat-square" /></a>
+      <a href="https://twinframe.evaabuilds.com"><img src="https://img.shields.io/badge/Try%20it-Live-FF4FA3?style=flat-square" /></a>
       <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
       <img src="https://img.shields.io/badge/Puppeteer-40B5A4?style=flat-square&logo=puppeteer&logoColor=white" />
     </td>
