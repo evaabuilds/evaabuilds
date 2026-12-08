@@ -32,6 +32,16 @@
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <h3>🧸 <a href="https://buddybox.evaabuilds.com">Buddy Box</a></h3>
+      <p>A tiny box of everyday magic. <b>15 daily tools</b> for students and creators, like Bio Fonts, QR Maker, Bill Split, Notes to PDF and Meme Maker, plus 4 mini games. Everything runs <b>in your browser</b>: no upload, no login. Installable on phone and desktop, and works offline.</p>
+      <a href="https://buddybox.evaabuilds.com"><img src="https://img.shields.io/badge/Try%20it-Live-FF4FA3?style=flat-square" /></a>
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+      <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" />
+      <img src="https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>🛡️ <a href="https://github.com/evaabuilds/gatekeep">GateKeep</a></h3>
       <p>AI Code Security Gate. Paste code and get <b>Semgrep</b> findings plus an <b>AI review</b> with severity, explanation and a suggested fix.</p>
