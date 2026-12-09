@@ -34,7 +34,7 @@
   <tr>
     <td colspan="2" valign="top">
       <h3>🧸 <a href="https://buddybox.evaabuilds.com">Buddy Box</a></h3>
-      <p>A tiny box of everyday magic. <b>15 daily tools</b> for students and creators, like Bio Fonts, QR Maker, Bill Split, Notes to PDF and Meme Maker, plus 4 mini games. Everything runs <b>in your browser</b>: no upload, no login. Installable on phone and desktop, and works offline.</p>
+      <p>A tiny box of everyday magic. <b>33 daily tools</b> for students and creators, like Smart Drop, Background Remover, PDF Toolkit, Voice to Text, Image to Text and Photo Upscaler, plus 4 mini games. Even the AI tools run <b>on your device</b>: no upload, no login. Installable on phone and desktop, and works offline.</p>
       <a href="https://buddybox.evaabuilds.com"><img src="https://img.shields.io/badge/Try%20it-Live-FF4FA3?style=flat-square" /></a>
       <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
       <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" />
